@@ -1,5 +1,5 @@
 {
-  "_readme": "Official Cambridge International AS Level grade thresholds, read from the official Cambridge grade threshold PDFs (source URL on each session; Oct/Nov 2020 rows use a mirror copy and Oct/Nov 2021 rows use an archived copy of Cambridge's PDF, because Cambridge's live PDF links are offline). No figure is estimated. 'thresholds' are the overall AS Level thresholds for the paper combination, on the weighted total (maxTotal). Component marks are converted with the official weighting factors in 'papers' (source: weightingSource). June 2020 was cancelled, so no table exists; no other session is missing.",
+  "_readme": "Official Cambridge International AS Level grade thresholds, read from the official Cambridge grade threshold PDFs (source URL on each session; Oct/Nov 2020 rows use a mirror copy and Oct/Nov 2021 rows use an archived copy of Cambridge's PDF, because Cambridge's live PDF links are offline). No figure is estimated. 'thresholds' are the overall AS Level thresholds for the paper combination, on the weighted total (maxTotal). Component marks are converted with the official weighting factors in 'papers' (source: weightingSource). June 2020 was cancelled, so no table exists. March sessions are not included: Cambridge offers the March series only to centres in India, and Chemistry and Physics use Paper 33 in March instead of the Paper 34 used in the app.",
   "subjects": {
     "9701": {
       "name": "Chemistry",
@@ -11,7 +11,7 @@
       ],
       "maxTotal": 130,
       "weightingSource": "https://www.cambridgeinternational.org/Images/206341-syllabus-component-weighting-factors.pdf",
-      "missing": "No sessions missing: every Oct/Nov session 2016-2025 and every June session 2016-2019 and 2021-2025 is included. June 2020 was cancelled, so no table exists. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
+      "missing": "June sessions are included up to June 2026; Oct/Nov sessions up to Nov 2025 (Nov 2026 is not published yet). June 2020 was cancelled, so no table exists. March sessions are not included: Cambridge offers the March series only to centres in India, and Chemistry and Physics use Paper 33 there instead of Paper 34. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
       "sessions": [
         { "series": "jun", "year": 2016, "thresholds": {"a": 81, "b": 69, "c": 57, "d": 45, "e": 33}, "source": "https://www.cambridgeinternational.org/images/332781-chemistry-9701-june-2016.pdf" },
         { "series": "nov", "year": 2016, "thresholds": {"a": 89, "b": 72, "c": 60, "d": 49, "e": 38}, "source": "https://www.cambridgeinternational.org/images/349605-chemistry-9701-november-2016.pdf" },
@@ -31,7 +31,8 @@
         { "series": "jun", "year": 2024, "thresholds": {"a": 82, "b": 65, "c": 53, "d": 41, "e": 29}, "source": "https://www.cambridgeinternational.org/Images/715952-chemistry-9701-june-2024-grade-threshold-table.pdf" },
         { "series": "nov", "year": 2024, "thresholds": {"a": 85, "b": 73, "c": 62, "d": 51, "e": 40}, "source": "https://www.cambridgeinternational.org/Images/727977-chemistry-9701-november-2024-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2025, "thresholds": {"a": 85, "b": 69, "c": 57, "d": 46, "e": 35}, "source": "https://www.cambridgeinternational.org/Images/740289-chemistry-9701-june-2025-grade-threshold-table.pdf" },
-        { "series": "nov", "year": 2025, "thresholds": {"a": 88, "b": 77, "c": 65, "d": 53, "e": 41}, "source": "https://www.cambridgeinternational.org/Images/749698-chemistry-9701-november-2025-grade-threshold-table.pdf" }
+        { "series": "nov", "year": 2025, "thresholds": {"a": 88, "b": 77, "c": 65, "d": 53, "e": 41}, "source": "https://www.cambridgeinternational.org/Images/749698-chemistry-9701-november-2025-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2026, "thresholds": {"a": 82, "b": 64, "c": 53, "d": 42, "e": 31}, "source": "https://www.cambridgeinternational.org/Images/761525-chemistry-9701-june-2026-grade-threshold-table.pdf" }
       ]
     },
     "9702": {
@@ -44,7 +45,7 @@
       ],
       "maxTotal": 130,
       "weightingSource": "https://www.cambridgeinternational.org/Images/206341-syllabus-component-weighting-factors.pdf",
-      "missing": "No sessions missing: every Oct/Nov session 2016-2025 and every June session 2016-2019 and 2021-2025 is included. June 2020 was cancelled, so no table exists. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
+      "missing": "June sessions are included up to June 2026; Oct/Nov sessions up to Nov 2025 (Nov 2026 is not published yet). June 2020 was cancelled, so no table exists. March sessions are not included: Cambridge offers the March series only to centres in India, and Chemistry and Physics use Paper 33 there instead of Paper 34. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
       "sessions": [
         { "series": "jun", "year": 2016, "thresholds": {"a": 90, "b": 81, "c": 69, "d": 58, "e": 47}, "source": "https://www.cambridgeinternational.org/images/332780-physics-9702-june-2016.pdf" },
         { "series": "nov", "year": 2016, "thresholds": {"a": 93, "b": 80, "c": 70, "d": 60, "e": 50}, "source": "https://www.cambridgeinternational.org/images/349674-physics-9702-.pdf" },
@@ -64,7 +65,8 @@
         { "series": "jun", "year": 2024, "thresholds": {"a": 100, "b": 87, "c": 73, "d": 60, "e": 47}, "source": "https://www.cambridgeinternational.org/Images/715961-physics-9702-june-2024-grade-threshold-table.pdf" },
         { "series": "nov", "year": 2024, "thresholds": {"a": 97, "b": 84, "c": 72, "d": 61, "e": 50}, "source": "https://www.cambridgeinternational.org/Images/728015-physics-9702-november-2024-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2025, "thresholds": {"a": 96, "b": 83, "c": 70, "d": 57, "e": 45}, "source": "https://www.cambridgeinternational.org/Images/740343-physics-9702-june-2025-grade-threshold-table.pdf" },
-        { "series": "nov", "year": 2025, "thresholds": {"a": 98, "b": 86, "c": 73, "d": 61, "e": 49}, "source": "https://www.cambridgeinternational.org/Images/749728-physics-9702-november-2025-grade-threshold-table.pdf" }
+        { "series": "nov", "year": 2025, "thresholds": {"a": 98, "b": 86, "c": 73, "d": 61, "e": 49}, "source": "https://www.cambridgeinternational.org/Images/749728-physics-9702-november-2025-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2026, "thresholds": {"a": 94, "b": 82, "c": 70, "d": 58, "e": 47}, "source": "https://www.cambridgeinternational.org/Images/761526-physics-9702-june-2026-grade-threshold-table.pdf" }
       ]
     },
     "9709": {
@@ -76,7 +78,7 @@
       ],
       "maxTotal": 125,
       "weightingSource": "https://www.cambridgeinternational.org/Images/206341-syllabus-component-weighting-factors.pdf",
-      "missing": "No sessions missing: every Oct/Nov session 2016-2025 and every June session 2016-2019 and 2021-2025 is included. June 2020 was cancelled, so no table exists. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
+      "missing": "June sessions are included up to June 2026; Oct/Nov sessions up to Nov 2025 (Nov 2026 is not published yet). June 2020 was cancelled, so no table exists. March sessions are not included: Cambridge offers the March series only to centres in India, and Chemistry and Physics use Paper 33 there instead of Paper 34. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
       "sessions": [
         { "series": "jun", "year": 2016, "thresholds": {"a": 105, "b": 90, "c": 74, "d": 58, "e": 43}, "source": "https://www.cambridgeinternational.org/images/332774-mathematics-9709-june-2016.pdf" },
         { "series": "nov", "year": 2016, "thresholds": {"a": 92, "b": 80, "c": 63, "d": 47, "e": 31}, "source": "https://www.cambridgeinternational.org/images/349676-mathematics-9709-.pdf" },
@@ -96,7 +98,8 @@
         { "series": "jun", "year": 2024, "thresholds": {"a": 96, "b": 79, "c": 60, "d": 42, "e": 24}, "source": "https://www.cambridgeinternational.org/Images/715960-mathematics-9709-june-2024-grade-threshold-table.pdf" },
         { "series": "nov", "year": 2024, "thresholds": {"a": 85, "b": 71, "c": 55, "d": 39, "e": 24}, "source": "https://www.cambridgeinternational.org/Images/728011-mathematics-9709-november-2024-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2025, "thresholds": {"a": 104, "b": 91, "c": 75, "d": 60, "e": 45}, "source": "https://www.cambridgeinternational.org/Images/740340-mathematics-9709-june-2025-grade-threshold-table.pdf" },
-        { "series": "nov", "year": 2025, "thresholds": {"a": 95, "b": 80, "c": 62, "d": 44, "e": 27}, "source": "https://www.cambridgeinternational.org/Images/749725-mathematics-9709-november-2025-grade-threshold-table.pdf" }
+        { "series": "nov", "year": 2025, "thresholds": {"a": 95, "b": 80, "c": 62, "d": 44, "e": 27}, "source": "https://www.cambridgeinternational.org/Images/749725-mathematics-9709-november-2025-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2026, "thresholds": {"a": 99, "b": 80, "c": 60, "d": 40, "e": 20}, "source": "https://www.cambridgeinternational.org/Images/761530-mathematics-9709-june-2026-grade-threshold-table.pdf" }
       ]
     }
   }
