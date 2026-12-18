@@ -1,0 +1,10 @@
+{
+  "name": "grade-predictor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cambridge AS Level grade predictor for Chemistry 9701, Physics 9702 and Mathematics 9709 (Oct/Nov 2026 estimate).",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

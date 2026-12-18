@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grade Predictor — Cambridge AS Level</title>
+  <meta name="description" content="Estimate your Cambridge AS Level grade thresholds for October/November 2026 from official past thresholds.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Grade Predictor</h1>
+    <p class="sub">Cambridge AS Level · October/November 2026 estimate</p>
+  </header>
+
+  <section class="card" aria-label="Choose subject and enter marks">
+    <div class="seg" role="radiogroup" aria-label="Subject">
+      <button type="button" role="radio" data-subject="9701" aria-checked="true">
+        <span>Chemistry</span><small>9701</small>
+      </button>
+      <button type="button" role="radio" data-subject="9702" aria-checked="false">
+        <span>Physics</span><small>9702</small>
+      </button>
+      <button type="button" role="radio" data-subject="9709" aria-checked="false">
+        <span>Mathematics</span><small>9709</small>
+      </button>
+    </div>
+
+    <div id="papers" class="papers"></div>
+    <p id="total" class="total" aria-live="polite"></p>
+  </section>
+
+  <section class="card result" aria-live="polite">
+    <div class="head-row">
+      <p class="eyebrow">Predicted grade</p>
+    </div>
+    <div class="grade-row">
+      <span id="grade" class="grade">—</span>
+      <p id="gradeNote" class="grade-note">Enter your marks</p>
+    </div>
+
+    <table id="predTable" class="pred-table" aria-label="Predicted thresholds for October/November 2026">
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+    <p id="methodLine" class="fine"></p>
+  </section>
+
+  <section class="note" aria-label="Important note">
+    <p><strong>October/November 2026 thresholds are not published yet.</strong> These numbers are an estimate from past sessions. Real thresholds can be a few marks higher or lower.</p>
+    <p id="weightingNote"></p>
+  </section>
+
+  <section class="history" aria-label="Past official thresholds">
+    <div class="head-row">
+      <h2>Past thresholds</h2>
+      <span class="tag">official</span>
+    </div>
+    <p id="histNote" class="fine"></p>
+    <table id="histTable" class="hist-table" aria-label="Official AS Level grade thresholds by session">
+      <thead>
+        <tr><th>Session</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="missingNote" class="fine"></p>
+  </section>
+
+  <footer class="fine">
+    <p>Source: Cambridge International official grade threshold tables. Raw data: <a href="data/thresholds.json">data/thresholds.json</a>.</p>
+  </footer>
+</main>
+<script src="app.js" type="module"></script>
+</body>
+</html>
