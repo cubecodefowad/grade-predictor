@@ -1,5 +1,5 @@
 {
-  "_readme": "Official Cambridge International AS Level grade thresholds, read from Cambridge's official grade threshold PDFs (source URL on each session). No figure is estimated. The 'thresholds' are the overall AS Level thresholds for the paper combination, on the weighted total (maxTotal). Component marks are converted with the official weighting factors in 'papers' (source: weightingSource). Missing sessions are listed in each subject's 'missing' field and are left out, not guessed.",
+  "_readme": "Official Cambridge International AS Level grade thresholds, read from the official Cambridge grade threshold PDFs (source URL on each session; Oct/Nov 2020 rows use a mirror copy and Oct/Nov 2021 rows use an archived copy of Cambridge's PDF, because Cambridge's live PDF links are offline). No figure is estimated. 'thresholds' are the overall AS Level thresholds for the paper combination, on the weighted total (maxTotal). Component marks are converted with the official weighting factors in 'papers' (source: weightingSource). June 2020 was cancelled, so no table exists; no other session is missing.",
   "subjects": {
     "9701": {
       "name": "Chemistry",
@@ -11,15 +11,26 @@
       ],
       "maxTotal": 130,
       "weightingSource": "https://www.cambridgeinternational.org/Images/206341-syllabus-component-weighting-factors.pdf",
-      "missing": "Not included: Oct/Nov 2020 and Oct/Nov 2021 (no official Cambridge table could be found online), and June sessions for Chemistry. Missing sessions are left out, not estimated.",
+      "missing": "No sessions missing: every Oct/Nov session 2016-2025 and every June session 2016-2019 and 2021-2025 is included. June 2020 was cancelled, so no table exists. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
       "sessions": [
+        { "series": "jun", "year": 2016, "thresholds": {"a": 81, "b": 69, "c": 57, "d": 45, "e": 33}, "source": "https://www.cambridgeinternational.org/images/332781-chemistry-9701-june-2016.pdf" },
         { "series": "nov", "year": 2016, "thresholds": {"a": 89, "b": 72, "c": 60, "d": 49, "e": 38}, "source": "https://www.cambridgeinternational.org/images/349605-chemistry-9701-november-2016.pdf" },
+        { "series": "jun", "year": 2017, "thresholds": {"a": 85, "b": 72, "c": 59, "d": 46, "e": 34}, "source": "https://www.cambridgeinternational.org/Images/410538-chemistry-9701-june-2017.pdf" },
         { "series": "nov", "year": 2017, "thresholds": {"a": 93, "b": 77, "c": 66, "d": 55, "e": 44}, "source": "https://www.cambridgeinternational.org/Images/434278-cambridge-international-as-a-level-chemistry-9701-.pdf" },
+        { "series": "jun", "year": 2018, "thresholds": {"a": 93, "b": 80, "c": 67, "d": 54, "e": 42}, "source": "https://www.cambridgeinternational.org/Images/500610-chemistry-9701-.pdf" },
         { "series": "nov", "year": 2018, "thresholds": {"a": 87, "b": 73, "c": 62, "d": 51, "e": 41}, "source": "https://www.cambridgeinternational.org/Images/521881-chemistry-9701-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2019, "thresholds": {"a": 94, "b": 80, "c": 68, "d": 57, "e": 46}, "source": "https://www.cambridgeinternational.org/Images/551946-chemistry-grade-threshold-table-9701-.pdf" },
         { "series": "nov", "year": 2019, "thresholds": {"a": 85, "b": 71, "c": 61, "d": 51, "e": 41}, "source": "https://www.cambridgeinternational.org/Images/572161-chemistry-grade-threshold-table-9701-.pdf" },
+        { "series": "nov", "year": 2020, "thresholds": {"a": 73, "b": 60, "c": 49, "d": 39, "e": 29}, "source": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9701_w20_gt.pdf", "sourceNote": "Mirror copy of the official Cambridge table (Cambridge's live PDF is offline)." },
+        { "series": "jun", "year": 2021, "thresholds": {"a": 80, "b": 66, "c": 53, "d": 40, "e": 28}, "source": "https://www.cambridgeinternational.org/Images/632232-chemistry-9701.pdf" },
+        { "series": "nov", "year": 2021, "thresholds": {"a": 71, "b": 59, "c": 48, "d": 37, "e": 26}, "source": "https://web.archive.org/web/20250518234224/https://www.cambridgeinternational.org/Images/645443-chemistry-grade-threshold-table-november-2021-9701-.pdf", "sourceNote": "Archived copy of the official Cambridge PDF (Cambridge's live PDF is offline)." },
+        { "series": "jun", "year": 2022, "thresholds": {"a": 73, "b": 56, "c": 45, "d": 34, "e": 23}, "source": "https://www.cambridgeinternational.org/Images/659665-cambridge-international-as-and-a-level-chemistry-9701-grade-threshold-table-june-2022.pdf" },
         { "series": "nov", "year": 2022, "thresholds": {"a": 74, "b": 60, "c": 49, "d": 38, "e": 27}, "source": "https://www.cambridgeinternational.org/Images/672511-chemistry-9701-november-2022-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2023, "thresholds": {"a": 80, "b": 60, "c": 49, "d": 38, "e": 28}, "source": "https://www.cambridgeinternational.org/Images/690795-chemistry-9701-june-2023-grade-threshold-table.pdf" },
         { "series": "nov", "year": 2023, "thresholds": {"a": 83, "b": 68, "c": 56, "d": 44, "e": 32}, "source": "https://www.cambridgeinternational.org/Images/705217-chemistry-9701-november-2023-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2024, "thresholds": {"a": 82, "b": 65, "c": 53, "d": 41, "e": 29}, "source": "https://www.cambridgeinternational.org/Images/715952-chemistry-9701-june-2024-grade-threshold-table.pdf" },
         { "series": "nov", "year": 2024, "thresholds": {"a": 85, "b": 73, "c": 62, "d": 51, "e": 40}, "source": "https://www.cambridgeinternational.org/Images/727977-chemistry-9701-november-2024-grade-threshold-table.pdf" },
+        { "series": "jun", "year": 2025, "thresholds": {"a": 85, "b": 69, "c": 57, "d": 46, "e": 35}, "source": "https://www.cambridgeinternational.org/Images/740289-chemistry-9701-june-2025-grade-threshold-table.pdf" },
         { "series": "nov", "year": 2025, "thresholds": {"a": 88, "b": 77, "c": 65, "d": 53, "e": 41}, "source": "https://www.cambridgeinternational.org/Images/749698-chemistry-9701-november-2025-grade-threshold-table.pdf" }
       ]
     },
@@ -33,7 +44,7 @@
       ],
       "maxTotal": 130,
       "weightingSource": "https://www.cambridgeinternational.org/Images/206341-syllabus-component-weighting-factors.pdf",
-      "missing": "Not included: Oct/Nov 2020 and Oct/Nov 2021 (no official Cambridge table could be found online), and June 2020 (series cancelled). Missing sessions are left out, not estimated.",
+      "missing": "No sessions missing: every Oct/Nov session 2016-2025 and every June session 2016-2019 and 2021-2025 is included. June 2020 was cancelled, so no table exists. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
       "sessions": [
         { "series": "jun", "year": 2016, "thresholds": {"a": 90, "b": 81, "c": 69, "d": 58, "e": 47}, "source": "https://www.cambridgeinternational.org/images/332780-physics-9702-june-2016.pdf" },
         { "series": "nov", "year": 2016, "thresholds": {"a": 93, "b": 80, "c": 70, "d": 60, "e": 50}, "source": "https://www.cambridgeinternational.org/images/349674-physics-9702-.pdf" },
@@ -43,7 +54,9 @@
         { "series": "nov", "year": 2018, "thresholds": {"a": 93, "b": 79, "c": 69, "d": 59, "e": 50}, "source": "https://www.cambridgeinternational.org/Images/521882-physics-9702-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2019, "thresholds": {"a": 97, "b": 86, "c": 75, "d": 64, "e": 53}, "source": "https://www.cambridgeinternational.org/Images/551947-physics-grade-threshold-table-9702-.pdf" },
         { "series": "nov", "year": 2019, "thresholds": {"a": 89, "b": 78, "c": 68, "d": 58, "e": 48}, "source": "https://www.cambridgeinternational.org/Images/572162-physics-grade-threshold-table-9702-.pdf" },
+        { "series": "nov", "year": 2020, "thresholds": {"a": 82, "b": 71, "c": 61, "d": 51, "e": 41}, "source": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9702_w20_gt.pdf", "sourceNote": "Mirror copy of the official Cambridge table (Cambridge's live PDF is offline)." },
         { "series": "jun", "year": 2021, "thresholds": {"a": 88, "b": 75, "c": 61, "d": 47, "e": 34}, "source": "https://www.cambridgeinternational.org/Images/632233-physics-9702.pdf" },
+        { "series": "nov", "year": 2021, "thresholds": {"a": 81, "b": 68, "c": 56, "d": 44, "e": 32}, "source": "https://web.archive.org/web/20250714141818/https://www.cambridgeinternational.org/Images/645444-physics-grade-threshold-table-november-2021-9702-.pdf", "sourceNote": "Archived copy of the official Cambridge PDF (Cambridge's live PDF is offline)." },
         { "series": "jun", "year": 2022, "thresholds": {"a": 88, "b": 74, "c": 60, "d": 46, "e": 33}, "source": "https://www.cambridgeinternational.org/Images/659666-cambridge-international-as-and-a-level-physics-9702-grade-threshold-table-june-2022.pdf" },
         { "series": "nov", "year": 2022, "thresholds": {"a": 84, "b": 72, "c": 59, "d": 47, "e": 35}, "source": "https://www.cambridgeinternational.org/Images/672512-physics-9702-november-2022-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2023, "thresholds": {"a": 96, "b": 84, "c": 71, "d": 58, "e": 45}, "source": "https://www.cambridgeinternational.org/Images/690796-physics-9702-june-2023-grade-threshold-table.pdf" },
@@ -63,7 +76,7 @@
       ],
       "maxTotal": 125,
       "weightingSource": "https://www.cambridgeinternational.org/Images/206341-syllabus-component-weighting-factors.pdf",
-      "missing": "Not included: Oct/Nov 2020 and Oct/Nov 2021 (no official Cambridge table could be found online), and June 2020 (series cancelled). Missing sessions are left out, not estimated.",
+      "missing": "No sessions missing: every Oct/Nov session 2016-2025 and every June session 2016-2019 and 2021-2025 is included. June 2020 was cancelled, so no table exists. For Oct/Nov 2020 and Oct/Nov 2021, Cambridge's live PDF links are offline: the Nov 2020 rows link to a mirror copy of the official table and the Nov 2021 rows link to an archived copy of the official PDF.",
       "sessions": [
         { "series": "jun", "year": 2016, "thresholds": {"a": 105, "b": 90, "c": 74, "d": 58, "e": 43}, "source": "https://www.cambridgeinternational.org/images/332774-mathematics-9709-june-2016.pdf" },
         { "series": "nov", "year": 2016, "thresholds": {"a": 92, "b": 80, "c": 63, "d": 47, "e": 31}, "source": "https://www.cambridgeinternational.org/images/349676-mathematics-9709-.pdf" },
@@ -73,7 +86,9 @@
         { "series": "nov", "year": 2018, "thresholds": {"a": 97, "b": 85, "c": 67, "d": 49, "e": 32}, "source": "https://www.cambridgeinternational.org/Images/521890-mathematics-9709-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2019, "thresholds": {"a": 105, "b": 91, "c": 75, "d": 59, "e": 43}, "source": "https://www.cambridgeinternational.org/Images/551952-mathematics-grade-threshold-table-9709-.pdf" },
         { "series": "nov", "year": 2019, "thresholds": {"a": 103, "b": 93, "c": 75, "d": 57, "e": 39}, "source": "https://www.cambridgeinternational.org/Images/572168-mathematics-grade-threshold-table-9709-.pdf" },
+        { "series": "nov", "year": 2020, "thresholds": {"a": 90, "b": 75, "c": 57, "d": 40, "e": 23}, "source": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/9709_w20_gt.pdf", "sourceNote": "Mirror copy of the official Cambridge table (Cambridge's live PDF is offline)." },
         { "series": "jun", "year": 2021, "thresholds": {"a": 82, "b": 68, "c": 52, "d": 36, "e": 21}, "source": "https://www.cambridgeinternational.org/Images/632249-mathematics-9709.pdf" },
+        { "series": "nov", "year": 2021, "thresholds": {"a": 79, "b": 63, "c": 46, "d": 29, "e": 13}, "source": "https://web.archive.org/web/20250519011425/https://www.cambridgeinternational.org/Images/645448-mathematics-grade-threshold-table-november-2021-9709-.pdf", "sourceNote": "Archived copy of the official Cambridge PDF (Cambridge's live PDF is offline)." },
         { "series": "jun", "year": 2022, "thresholds": {"a": 91, "b": 74, "c": 56, "d": 39, "e": 22}, "source": "https://www.cambridgeinternational.org/Images/659670-cambridge-international-as-and-a-level-mathematics-9709-grade-threshold-table-june-2022.pdf" },
         { "series": "nov", "year": 2022, "thresholds": {"a": 95, "b": 82, "c": 64, "d": 46, "e": 28}, "source": "https://www.cambridgeinternational.org/Images/672516-mathematics-9709-november-2022-grade-threshold-table.pdf" },
         { "series": "jun", "year": 2023, "thresholds": {"a": 87, "b": 70, "c": 54, "d": 38, "e": 23}, "source": "https://www.cambridgeinternational.org/Images/690800-mathematics-9709-june-2023-grade-threshold-table.pdf" },
