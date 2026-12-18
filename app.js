@@ -108,7 +108,8 @@ function renderSubject() {
 
   // Official history
   $('#histNote').textContent =
-    `Official AS totals out of ${subject.maxTotal}. Each session links to its Cambridge source PDF.` +
+    `Official AS totals out of ${subject.maxTotal}. Each session links to its source PDF` +
+    ' (Oct/Nov 2020–2021: mirror or archived copy of the Cambridge table).' +
     (jun ? ' June rows are lighter: extra signal only, counted less.' : '');
 
   const rows = [...subject.sessions].sort(
@@ -116,7 +117,7 @@ function renderSubject() {
   );
   $('#histTable').querySelector('tbody').innerHTML = rows.map((s) => `
     <tr class="${s.series === 'jun' ? 'jun' : ''}">
-      <td><a href="${s.source}" target="_blank" rel="noopener">${sessionLabel(s)}<span class="arrow">↗</span></a></td>
+      <td><a href="${s.source}" target="_blank" rel="noopener"${s.sourceNote ? ` title="${s.sourceNote}"` : ''}>${sessionLabel(s)}<span class="arrow">↗</span></a></td>
       ${GRADES.map((g) => `<td>${s.thresholds[g]}</td>`).join('')}
     </tr>`).join('');
 
